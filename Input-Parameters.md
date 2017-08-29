@@ -11,8 +11,7 @@ The PECA software will match the rows by the gene IDs, and only gene IDs that ap
 * **SMOOTHING**: The smoothing parameters. Two positive real number separated by a whitespace. Remove line if no smoothing is required.
 * **N BURN**: Number of burn-in.
 * **N THIN**: Number of thinning.
-* **N SAMPLE**: Number of MCMC samples to collect.
-Note that
+* **N SAMPLE**: Number of MCMC samples to collect.  Note that
 
 `(total number of iteration) = N BURN + N THIN × N SAMPLE`
 If module data (network information) is used, the following options need to be set:
