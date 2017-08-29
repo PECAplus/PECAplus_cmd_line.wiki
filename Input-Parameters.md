@@ -7,14 +7,13 @@ The PECA software will match the rows by the gene IDs, and only gene IDs that ap
 * **FILE Y**:
     * for PECA-pS: The name of the tab-delimited file containing the H channel (synthesis proxy) data. Append `0` after a whitespace to switch off log-transformation. The PECA software will match the rows by the gene IDs, only gene IDs that appear in both FILE M, FILE X and FILE Y will be analyzed. 
     * for all other PECA modules: The name of the tab-delimited file containing the protein data. Append ’0’ after a whitespace to switch off log-transformation. The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE X and FILE Y will be analysed.
-* TIME: The time points.
-* SMOOTHING: The smoothing parameters. Two positive real number separated by a whitespace. Remove line if no smoothing is required.
-* N BURN: Number of burn-in.
-* N THIN: Number of thinning.
-* N SAMPLE: Number of MCMC samples to collect.
+* **TIME**: The time points.
+* **SMOOTHING**: The smoothing parameters. Two positive real number separated by a whitespace. Remove line if no smoothing is required.
+* **N BURN**: Number of burn-in.
+* **N THIN**: Number of thinning.
+* **N SAMPLE**: Number of MCMC samples to collect.
 Note that
-
-(total number of iteration) = N BURN + N THIN × N SAMPLE
+    (total number of iteration) = N BURN + N THIN × N SAMPLE
 If module data (network information) is used, the following options need to be set:
 * MODULE: The name of the file containing the module data. Exclude this line when module data is not used. The PECA GSA software requires that the user provide the following options for data processing and modeling:
 * FDR cutoff: The FDR cutoff for the selection of genes. Values should be between 0 and 1.
