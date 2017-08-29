@@ -1,7 +1,9 @@
 PECA expects three mandatory input files. These include **gene data**, **protein data**. The last file is a container for input parameters, which describes the name of the two data files, the number of replicates, and the time points (example files can be found in the `examples` (<- insert link) folder).
 
   The PECA software requires that the user provide the following options for data processing and modeling:
-* **FILE X**: The name of the tab-delimited file containing the mRNA data. Append `0` after a whitespace to switch off log-transformation.
+* **FILE X**:  
+The name of the tab-delimited file containing the mRNA data.  
+Append `0` after a whitespace to switch off log-transformation.
 * **FILE M (PECA-pS only)**: The name of the tab-delimited file containing the M channel (degradation proxy) data. Append ’0’ after a whitespace to switch off log-transformation.
 The PECA software will match the rows by the gene IDs, and only gene IDs that appear in both FILE M, FILE X and FILE Y will be analyzed.
 * **FILE Y**:
