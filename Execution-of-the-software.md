@@ -19,4 +19,4 @@ Optionally, run the GSA analysis on the PECA output:
 After the completion of the MCMC, run the Python script to get the summary and gene-
 80 specific plots. Optionally, run the GSA analysis on the PECA output:
 
-` >.\peca_gsa\windows64binary\gsa.exe [gsa-input-parameter-file]`
+` > .\peca_gsa\windows64binary\gsa.exe [gsa-input-parameter-file]`
