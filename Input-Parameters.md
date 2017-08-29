@@ -12,8 +12,7 @@ The PECA software will match the rows by the gene IDs, and only gene IDs that ap
 * **N BURN**: Number of burn-in.
 * **N THIN**: Number of thinning.
 * **N SAMPLE**: Number of MCMC samples to collect.  
-Note that
-
+Note that  
 `(total number of iteration) = N BURN + N THIN × N SAMPLE`
 If module data (network information) is used, the following options need to be set:
 * MODULE: The name of the file containing the module data. Exclude this line when module data is not used. The PECA GSA software requires that the user provide the following options for data processing and modeling:
