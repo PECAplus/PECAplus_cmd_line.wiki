@@ -6,21 +6,21 @@ FILE_X = RS_mRNA_match.txt
 FILE_Y = RS_prot_match.txt
 
 ## Indicate there are two replicates in this data set
-N REP = 2
+N_REP = 2
 
 ## We are purposefully giving an equally spaced time point for PECA modeling for a reason. 
 ## When you have irregularly spaced time intervals, 
 ## the rate ratios can be inaccurately estimated for larger intervals (30 min interval versus 8 hour interval)
 TIME = 0 1 2 3 4 5 6 7
-136
-137 ## PECA model pa ramete rs a re e stimated u sing a sampling−based a l g o r it hm c a l l e d
-138 MCMC. Thi s r e q u i r e s a few ba s i c parameters , i n c l u d i n g the number of burn
-139 −i n sampling , the number of main sampling , and the number of t h i n n i n g .
-140 T y p i c a l model f i t w it h thousands of genes ta ke s around 2 hour o r so , which
-141 i s we use p r e f i t t e d models d u r i n g t h i s t u t o r i a l .
-142 N BURN = 1000
-143 N THIN = 10
-144 N SAMPLE = 1000
+
+## PECA model parameters are estimated using a sampling-based algorithm called MCMC. 
+## This requires a few basic parameters, including the number of burn-in sampling,
+## the number of main sampling, and the number of thinning.
+## Typical model fit with thousands of genes takes around 2 hours or so,
+## which is why we use pre-fitted models during this tutorial
+N_BURN = 1000
+N_THIN = 10
+N_SAMPLE = 1000
 145
 146 ## The smoothing pa ramete rs . The f i r s t value i n d i c a t e s how smooth the cu rve
 147 should be ; a sma l l value w i l l y i e l d a smoother cu rve ( smoother ) , a l a r g e
