@@ -21,8 +21,8 @@ TIME = 0 1 2 3 4 5 6 7
 N_BURN = 1000
 N_THIN = 10
 N_SAMPLE = 1000
-145
-146 ## The smoothing pa ramete rs . The f i r s t value i n d i c a t e s how smooth the cu rve
+
+## The smoothing parameters. The f i r s t value i n d i c a t e s how smooth the cu rve
 147 should be ; a sma l l value w i l l y i e l d a smoother cu rve ( smoother ) , a l a r g e
 148 value a cu rve i n t e r p o l a t i n g the data c l o s e l y ( l e s s smooth ) . The second
 149 value i n d i c a t e s how much the cu rve s h r i n k towa rd the p r i o r mean ; a sma l l
