@@ -8,7 +8,9 @@ FILE_Y = RS_prot_match.txt
 ## Indicate there are two replicates in this data set
 N REP = 2
 
-## We are purposefully giving an equally spaced time point for PECA modeling for a reason. When you have irregularly spaced time intervals, the rate ratios can be inaccurately estimated for larger intervals (30 min interval versus 8 hour interval)
+## We are purposefully giving an equally spaced time point for PECA modeling for a reason. 
+## When you have irregularly spaced time intervals, 
+## the rate ratios can be inaccurately estimated for larger intervals (30 min interval versus 8 hour interval)
 TIME = 0 1 2 3 4 5 6 7
 136
 137 ## PECA model pa ramete rs a re e stimated u sing a sampling−based a l g o r it hm c a l l e d
