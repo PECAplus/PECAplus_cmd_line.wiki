@@ -22,25 +22,21 @@ N_BURN = 1000
 N_THIN = 10
 N_SAMPLE = 1000
 
-## The smoothing parameters. The f i r s t value i n d i c a t e s how smooth the cu rve
-147 should be ; a sma l l value w i l l y i e l d a smoother cu rve ( smoother ) , a l a r g e
-148 value a cu rve i n t e r p o l a t i n g the data c l o s e l y ( l e s s smooth ) . The second
-149 value i n d i c a t e s how much the cu rve s h r i n k towa rd the p r i o r mean ; a sma l l
-150 value w i l l cause i t t o s h r i n k towa rd the p r i o r mean . Suggested value s a re
-151 here :
-152 SMOOTHING= 2.0 1.0
-153
-154 ## For PECA−N only , the f i l e t h a t g i ve s the pathway i nf o rm at i o n . MODULE SIZE
-155 i n d i c a t e s the minimum and maximum s i z e of the pathway t o be used i n the
-156 a n a l y s i s .
-157 MODULE= 9606. p r o t e i n . a ct i o n s . v10 . 5 ensg . t x t
-158 %MODULE SIZE=0 20
+## The smoothing parameters. 
+## The first value indicates how smooth the curve should be; 
+## a small value will yield a smoother curve (smoother),
+## a large value will yield a curve interpolating the data closely (less smooth).
+## The second value will cause it to shrink towards the prior mean. 
+## Suggested values are as follows:
+SMOOTHING= 2.0 1.0
 
-5
-
-159
+## For PECA−N only, the file that gives the pathway information.
+## MODULE SIZE indicates the minimum and maximum size of the pathway
+## to be used in the analysis.
+MODULE= 9606.protein.actions.v10.5_ensg.txt
 ```
-160 4.4.2 Run PECA
+
+## Run PECA
 161 Once the input parameter file and the two input files are prepared, you can run the PECA
 162 analysis using the following command:
 163
