@@ -1,9 +1,9 @@
 # Tutorial: PECA, PECA-N Analysis of mRNA-protein Data
 ## input parameter file
 ```
-124 ## The two f i l e s a re RNA and p r o t e i n i n p u t f i l e s .
-125 FILE X = RS mRNA match . t x t
-126 FILE Y = RS p rot match . t x t
+## Indicate there are two replicates in this data set
+FILE_X = RS_mRNA_match.txt
+FILE_Y = RS_prot_match.txt
 127
 128 ## I n d i c a t e t h a t t h e r e a re two r e p l i c a t e s i n t h i s data s et
 129 N REP = 2
