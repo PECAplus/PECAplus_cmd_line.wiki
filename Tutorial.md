@@ -1,18 +1,15 @@
 # Tutorial: PECA, PECA-N Analysis of mRNA-protein Data
 ## input parameter file
 ```
-## Indicate there are two replicates in this data set
+## The two files are RNA and protein input files
 FILE_X = RS_mRNA_match.txt
 FILE_Y = RS_prot_match.txt
-127
-128 ## I n d i c a t e t h a t t h e r e a re two r e p l i c a t e s i n t h i s data s et
-129 N REP = 2
-130
-131 ## We a re p u r p o s e f u l l y g i v i n g an e q u a l l y spaced time p o i n t f o r PECA modeling
-132 f o r a reason . When you have i r r e g u l a r l y spaced time i n t e r v a l s , the r at e
-133 r a t i o s can be i n a c c u r a t e l y e stimated f o r l a r g e r i n t e r v a l s (30 min i n t e r v a l
-134 ve rsus 8 hour i n t e r v a l ) .
-135 TIME = 0 1 2 3 4 5 6 7
+
+## Indicate there are two replicates in this data set
+N REP = 2
+
+## We are purposefully giving an equally spaced time point for PECA modeling for a reason. When you have irregularly spaced time intervals, the rate ratios can be inaccurately estimated for larger intervals (30 min interval versus 8 hour interval)
+TIME = 0 1 2 3 4 5 6 7
 136
 137 ## PECA model pa ramete rs a re e stimated u sing a sampling−based a l g o r it hm c a l l e d
 138 MCMC. Thi s r e q u i r e s a few ba s i c parameters , i n c l u d i n g the number of burn
