@@ -4,16 +4,13 @@ The Python script will produce the following output:
 This file contains log_e-transformed mRNA and protein data, rate parameters and change points scores. The columns headers are:
 * RX where X is the time point  
   * the synthesis rates for PECA-R and PECA-pS
-91 – the rates ratio for PECA
-92 • signedCPSX where X is the time point, the change point score (for PECA) or the
-93 synthesis change point score(for PECA-R,PECA-pS) by the direction of the change
-94 (’-’ indicates down regulation).
-95 • FDRX where X is the time point, the false discovery rates
-96 • (PECA-R and PECA-pS only) DX where X is the time point, the degradation rates
-97 • (PECA-R and PECA-pS only) signedCPDX where X is the time point, the change
-98 point score for degradation rates by the direction of the change (’-’ indicates down
-99 regulation).
-100 4.2 mRNAprot.pdf
+  * the rates ratio for PECA
+* signedCPSX where X is the time point, the change point score (for PECA) or the synthesis change point score(for PECA-R,PECA-pS) by the direction of the change (’-’ indicates down regulation).
+* FDRX where X is the time point, the false discovery rates
+* (PECA-R and PECA-pS only) DX where X is the time point, the degradation rates
+* (PECA-R and PECA-pS only) signedCPDX where X is the time point, the change point score for degradation rates by the direction of the change (’-’ indicates down regulation).
+
+# mRNAprot.pdf
 101 The gene-specific plots.
 102
 103
