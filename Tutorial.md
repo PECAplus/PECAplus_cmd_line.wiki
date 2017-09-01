@@ -113,3 +113,45 @@ After the completion of the MCMC, run the Python script to get the summary and g
 
 `> python3 peca.py`
 
+# Tutorial: PECA-R Analysis of mRNA-protein Data
+
+## input parameter file
+
+```
+## The two files are RNA and protein input files
+FILE_X = infX.txt 0
+FILE_Y = TableS1LPSmh.txt
+
+## Indicate that there are two replicates in this data set
+N_REP = 2
+
+## Time points in the experiment
+TIME = 0 1 2 4 6 9 12
+
+## The smoothing parameters. 
+## The first value indicates how smooth the curve should be; 
+## a small value will yield a smoother curve (smoother),
+## a large value will yield a curve interpolating the data closely (less smooth).
+## The second value will cause it to shrink towards the prior mean. 
+#SMOOTHING= 2.0 1.0
+
+## PECA model parameters are estimated using a sampling-based algorithm called MCMC. 
+## This requires a few basic parameters, including the number of burn-in sampling,
+## the number of main sampling, and the number of thinning.
+## Typical model fit with thousands of genes takes around 2 hours or so,
+## which is why we use pre-fitted models during this tutorial
+N_BURN = 1000
+N_THIN = 10
+N_SAMPLE = 1000
+```
+
+## Run PECA-R
+
+Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
+
+`> ./peca/bin/peca <input_parameter_filename_here>`
+
+After the completion of the MCMC, run the Python script to get the summary and gene- specific plots
+
+`> python3 peca.py`
+
