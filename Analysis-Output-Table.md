@@ -26,3 +26,4 @@ A table of p-values corresponding to the CPS in PECA analysis. The columns heade
 * **MaxSig(Down)**, the maximum of −log10(Down(X)) for all X.
 * **Sig(X)** where X is the time point, the p-value based on the number of up-regulated and down-regulated genes
 * **Max(Both)**, the maximum of −log10(Sig(X)) for all X.
+
