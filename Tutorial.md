@@ -34,18 +34,15 @@ SMOOTHING= 2.0 1.0
 ## MODULE SIZE indicates the minimum and maximum size of the pathway
 ## to be used in the analysis.
 MODULE= 9606.protein.actions.v10.5_ensg.txt
+#MODULE_SIZE=0 20
 ```
 
 ## Run PECA
-161 Once the input parameter file and the two input files are prepared, you can run the PECA
-162 analysis using the following command:
-163
-164 > . / peca / b i n / peca i n p ut p a r am et e r f i l e n am e h e r e 165
+Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
+`> . /peca/bin/peca <input_parameter_filename_here>`
 
-166 After the completion of the MCMC, run the Python script to get the summary and gene-
-167 specific plots
-168
-169 > python3 peca . py 170
+After the completion of the MCMC, run the Python script to get the summary and gene-specific plots
+`> python3 peca.py`
 
 171 4.4.3 PECA GSA input file
 172 Optionally, once the PECA analysis is done, a GSA analysis can be done on the change
