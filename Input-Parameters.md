@@ -27,6 +27,7 @@ Note that
 If module data (network information) is used, the following options need to be set:
 * **MODULE**: The name of the file containing the module data. Exclude this line when module data is not used.
 
+
 The PECA GSA software requires that the user provide the following options for data processing and modeling:
 * **FDR cutoff**: The FDR cutoff for the selection of genes. Values should be between 0 and 1.
 * **GO term table**: The pathway / gene group / biological function data.
