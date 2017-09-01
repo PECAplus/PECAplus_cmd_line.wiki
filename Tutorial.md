@@ -68,7 +68,7 @@ Once the input parameter file are prepared, you can run the PECA GSA analysis us
 
 ` > ./peca_gsa/bin/gsa <input_parameter_filename_here>`
 
-#Tutorial: PECA-pS Analysis of mRNA-protein Data
+# Tutorial: PECA-pS Analysis of mRNA-protein Data
 
 ## input parameter file
 
