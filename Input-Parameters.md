@@ -1,4 +1,4 @@
-PECA expects three mandatory input files. These include **gene data**, **protein data**. The last file is a container for input parameters, which describes the name of the two data files, the number of replicates, and the time points (example files can be found in the `examples` (<- insert link) folder).
+PECA expects three mandatory input files. These include **gene data**, **protein data**. The last file is a container for input parameters, which describes the name of the two data files, the number of replicates, and the time points (example files can be found in the [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) folder).
 
   The PECA software requires that the user provide the following options for data processing and modeling:
 * **FILE X**:  
