@@ -65,5 +65,40 @@ BACKGROUND=50 5
 
 ## Run PECA_GSA
 Once the input parameter file are prepared, you can run the PECA GSA analysis using the following command:
+
 ` > ./peca_gsa/bin/gsa <input_parameter_filename_here>`
 
+#Tutorial: PECA-pS Analysis of mRNA-protein Data
+
+## input parameter file
+
+```
+## The three files are RNA and protein 
+## (FILE_M for degradation proxy, FILE_Y for synthesis proxy)
+## input files
+FILE_X = TableS2LPS.txt
+FILE_M = synM.txt 0
+FILE_Y = synH.txt 0
+
+## Indicate that there are two replicates in this data set
+N_REP = 2
+
+## Time points in the experiment
+TIME = 0 1 2 4 6 9 12
+
+## The smoothing parameters. 
+## The first value indicates how smooth the curve should be; 
+## a small value will yield a smoother curve (smoother),
+## a large value will yield a curve interpolating the data closely (less smooth).
+## The second value will cause it to shrink towards the prior mean. 
+SMOOTHING= 2.0 1.0
+
+## PECA model parameters are estimated using a sampling-based algorithm called MCMC. 
+## This requires a few basic parameters, including the number of burn-in sampling,
+## the number of main sampling, and the number of thinning.
+## Typical model fit with thousands of genes takes around 2 hours or so,
+## which is why we use pre-fitted models during this tutorial
+N_BURN = 1000
+N_THIN = 10
+N_SAMPLE = 1000
+```
