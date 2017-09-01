@@ -2,8 +2,8 @@
 ## input parameter file
 ```
 ## The two files are RNA and protein input files
-FILE_X = RS_mRNA_match.txt
-FILE_Y = RS_prot_match.txt
+FILE_X = RS_mRNA_match.txt 0
+FILE_Y = RS_prot_match.txt 0
 
 ## Indicate there are two replicates in this data set
 N_REP = 2
