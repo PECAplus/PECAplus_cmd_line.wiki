@@ -34,7 +34,6 @@ SMOOTHING= 2.0 1.0
 ## MODULE SIZE indicates the minimum and maximum size of the pathway
 ## to be used in the analysis.
 MODULE= 9606.protein.actions.v10.5_ensg.txt
-#MODULE_SIZE=0 20
 ```
 
 ## Run PECA

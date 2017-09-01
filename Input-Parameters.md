@@ -25,7 +25,9 @@ Note that
 `(total number of iteration) = N BURN + N THIN × N SAMPLE`  
 
 If module data (network information) is used, the following options need to be set:
-* **MODULE**: The name of the file containing the module data. Exclude this line when module data is not used. The PECA GSA software requires that the user provide the following options for data processing and modeling:
+* **MODULE**: The name of the file containing the module data. Exclude this line when module data is not used.
+
+The PECA GSA software requires that the user provide the following options for data processing and modeling:
 * **FDR cutoff**: The FDR cutoff for the selection of genes. Values should be between 0 and 1.
 * **GO term table**: The pathway / gene group / biological function data.
 * **BACKGROUND**: The first number is the minimum percentage of genes in ’data R CPS’ for a pathway to be analysed. This value should be between 0 and 100. The second number is the minimum number of genes that must be selected for an particular pathway to tested (otherwise p-value 1 is reported for the pathway). This value should be a positive integer.
