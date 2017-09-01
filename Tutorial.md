@@ -30,7 +30,7 @@ N_SAMPLE = 1000
 ## Suggested values are as follows:
 SMOOTHING= 2.0 1.0
 
-## For PECA−N only, the file that gives the pathway information.
+## For PECA−N only, the file that gives the network information.
 MODULE= 9606.protein.actions.v10.5_ensg.txt
 ```
 
