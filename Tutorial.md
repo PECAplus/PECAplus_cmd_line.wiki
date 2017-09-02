@@ -130,7 +130,7 @@ TIME = 0 1 2 4 6 9 12
 ## a small value will yield a smoother curve (smoother),
 ## a large value will yield a curve interpolating the data closely (less smooth).
 ## The second value will cause it to shrink towards the prior mean. 
-#SMOOTHING= 2.0 1.0
+# SMOOTHING= 2.0 1.0
 
 ## PECA model parameters are estimated using a sampling-based algorithm called MCMC. 
 ## This requires a few basic parameters, including the number of burn-in sampling,
