@@ -1,4 +1,5 @@
 # Tutorial: PECA, PECA-N Analysis of mRNA-protein Data
+Note: The input parameter files appears as input_params.txt in the [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) folder.
 ## input parameter file
 ```
 ## The two files are RNA and protein input files
