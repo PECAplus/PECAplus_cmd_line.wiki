@@ -42,7 +42,7 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 After the completion of the MCMC, run the Python script to get the summary and gene-specific plots
 
-`> python3 peca.py`
+`> python3 peca_core.py`
 
 ## PECA_GSA input file
 Optionally, once the PECA analysis is done, a GSA analysis can be done on the change points scores. First the input file:
@@ -109,7 +109,7 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 After the completion of the MCMC, run the Python script to get the summary and gene- specific plots
 
-`> python3 peca.py`
+`> python3 peca_r.py`
 
 # Tutorial: PECA-R Analysis of mRNA-protein Data
 
@@ -151,5 +151,5 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 After the completion of the MCMC, run the Python script to get the summary and gene- specific plots
 
-`> python3 peca.py`
+`> python3 peca_r.py`
 
