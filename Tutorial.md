@@ -36,7 +36,7 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 After the completion of the MCMC, run the Python script to get the summary and gene- specific plots
 
-`> python3 `[peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_r/peca_r.py)
+`> python3 `[peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py)
 
 # Tutorial: PECA-R Analysis of mRNA-protein Data
 
@@ -52,5 +52,5 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 After the completion of the MCMC, run the Python script to get the summary and gene- specific plots
 
-`> python3 `[peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_r/peca_r.py)
+`> python3 `[peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py)
 
