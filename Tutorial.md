@@ -2,39 +2,6 @@ Note: The input parameter files appears as `input_params.txt` in the [examples](
 # Tutorial: PECA, PECA-N Analysis of mRNA-protein Data
 ## input parameter file
 [input params file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_n/input_params.txt)
-```
-## The two files are RNA and protein input files
-FILE_X = RS_mRNA_match.txt 0
-FILE_Y = RS_prot_match.txt 0
-
-## Indicate there are two replicates in this data set
-N_REP = 2
-
-## We are purposefully giving an equally spaced time point for PECA modeling for a reason. 
-## When you have irregularly spaced time intervals, 
-## the rate ratios can be inaccurately estimated for larger intervals (30 min interval versus 8 hour interval)
-TIME = 0 1 2 3 4 5 6 7
-
-## PECA model parameters are estimated using a sampling-based algorithm called MCMC. 
-## This requires a few basic parameters, including the number of burn-in sampling,
-## the number of main sampling, and the number of thinning.
-## Typical model fit with thousands of genes takes around 2 hours or so,
-## which is why we use pre-fitted models during this tutorial
-N_BURN = 1000
-N_THIN = 10
-N_SAMPLE = 1000
-
-## The smoothing parameters. 
-## The first value indicates how smooth the curve should be; 
-## a small value will yield a smoother curve (smoother),
-## a large value will yield a curve interpolating the data closely (less smooth).
-## The second value will cause it to shrink towards the prior mean. 
-## Suggested values are as follows:
-SMOOTHING= 2.0 1.0
-
-## The file that gives the network information.
-MODULE= 9606.protein.actions.v10.5_ensg.txt
-```
 
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
