@@ -38,7 +38,7 @@ MODULE= 9606.protein.actions.v10.5_ensg.txt
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
 
-`> . /peca_core/bin/peca <input_parameter_filename_here>`
+`> ./peca_core/bin/peca <input_parameter_filename_here>`
 
 After the completion of the MCMC, run the Python script to get the summary and gene-specific plots
 
