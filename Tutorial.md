@@ -1,7 +1,7 @@
 Note: The input parameter files appears as `input_params.txt` in the [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) folder. PECA-core and PECA-N uses the same set of binary and Python script in the [peca_core](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/peca_core) folder, PECA-R and PECA-PS uses the same set binary and Python script in [peca_r](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/peca_R) folder. All files in [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) are in Unix format, please use [unix2dos](http://dos2unix.sourceforge.net/) if you are on Windows platform.
 # Tutorial: PECA, PECA-N Analysis of mRNA-protein Data
 ## input parameter file
-[input params file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_n/input_params.txt)
+[input parameter file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_n/input_params.txt)
 
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
