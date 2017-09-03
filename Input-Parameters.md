@@ -7,11 +7,11 @@ Append `0` after a whitespace to switch off log-transformation.
 * **FILE M (PECA-pS only)**:  
 The name of the tab-delimited file containing the M channel (degradation proxy) data.  
 Append `0` after a whitespace to switch off log-transformation.  
-The PECA software will match the rows by the gene IDs, and only gene IDs that appear in both FILE M, FILE X and FILE Y will be analyzed.
+The PECA software will match the rows by the gene IDs, and only gene IDs that appear in all FILE M, FILE X and FILE Y will be analyzed.
 * **FILE Y**:
     * for PECA-pS: The name of the tab-delimited file containing the H channel (synthesis proxy) data.  
 Append `0` after a whitespace to switch off log-transformation.  
-The PECA software will match the rows by the gene IDs, only gene IDs that appear in both FILE M, FILE X and FILE Y will be analyzed. 
+The PECA software will match the rows by the gene IDs, only gene IDs that appear in all FILE M, FILE X and FILE Y will be analyzed. 
     * for all other PECA modules: The name of the tab-delimited file containing the protein data.  
 Append `0` after a whitespace to switch off log-transformation.  
 The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE X and FILE Y will be analysed.
