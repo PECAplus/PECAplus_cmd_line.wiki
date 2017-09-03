@@ -8,9 +8,9 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 `> ./peca_core/bin/peca <input_parameter_filename_here>`
 
-After the completion of the MCMC, run the Python script to get the summary and gene-specific plots
+After the completion of the MCMC, run the [Python script](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_core/peca_core.py"peca_core.py") to get the summary and gene-specific plots
 
-`> python3 `[peca_core.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_core/peca_core.py)
+`> python3 peca_core.py`
 
 ## PECA_GSA input file
 Optionally, once the PECA analysis is done, a GSA analysis can be done on the change points scores. First the input file:
