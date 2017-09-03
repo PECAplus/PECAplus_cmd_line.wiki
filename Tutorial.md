@@ -34,7 +34,7 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 `> ./peca_R/bin/peca <input_parameter_filename_here>`
 
-After the completion of the MCMC, run the Python script [peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py "peca_core.py") to get the summary and gene-specific plots
+After the completion of the MCMC, run the Python script [peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py "peca_r.py") to get the summary and gene-specific plots
 
 `> python3 peca_r.py`
 
@@ -50,9 +50,9 @@ Once the input parameter file and the two input files are prepared, you can run 
 
 `> ./peca_R/bin/peca <input_parameter_filename_here>`
 
-After the completion of the MCMC, run the Python script to get the summary and gene- specific plots
+After the completion of the MCMC, run the Python script [peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py "peca_r.py") to get the summary and gene-specific plots
 
-`> python3 `[peca_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py)
+`> python3 peca_r.py`
 
 # Tutorial: PECA, PECA-N mRNA-level inference
 ## input parameter file
