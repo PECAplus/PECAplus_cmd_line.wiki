@@ -14,20 +14,7 @@ After the completion of the MCMC, run the Python script to get the summary and g
 
 ## PECA_GSA input file
 Optionally, once the PECA analysis is done, a GSA analysis can be done on the change points scores. First the input file:
-```
-## the FDR cutoff for the selection of genes with signifcant change point scores
-
-FDR_cutoff=.05
-
-## the GO term table
-GO_term_table=GE_combinedpathways_human_ensg.txt
-
-## The first number is the minimum percentage of genes in ’data R CPS’ for a pathway to be analysed.
-## This value should be between 0 and 100.
-## The second number is the minimum number of genes 
-## that must be selected for an particular pathway to have a p−value
-BACKGROUND=50 5
-```
+[input parameter file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_gsa/input_params.txt)
 
 ## Run PECA_GSA
 Once the input parameter file are prepared, you can run the PECA GSA analysis using the following command:
