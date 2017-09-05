@@ -6,7 +6,7 @@ This file contains log_e-transformed mRNA and protein data, rate parameters and 
   * the synthesis rates for PECA-R and PECA-pS
   * the rates ratio for PECA
 * **signedCPS**X where X is the time point, the change point score (for PECA) or the synthesis change point score(for PECA-R,PECA-pS) by the direction of the change (’-’ indicates down regulation).
-* **FDR**X where X is the time point, the false discovery rates
+* **FDR**X where X is the time point, the false discovery rates for the regulation rate ratio
 * (PECA-R and PECA-pS only) **D**X where X is the time point, the degradation rates
 * (PECA-R and PECA-pS only) **signedCPD**X where X is the time point, the change point score for degradation rates by the direction of the change (’-’ indicates down regulation).
 * (PECA-R and PECA-pS only) **FDR_S**X where X is the time point, the FDR for synthesis rates
