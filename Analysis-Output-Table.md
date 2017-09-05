@@ -9,6 +9,8 @@ This file contains log_e-transformed mRNA and protein data, rate parameters and 
 * **FDR**X where X is the time point, the false discovery rates
 * (PECA-R and PECA-pS only) **D**X where X is the time point, the degradation rates
 * (PECA-R and PECA-pS only) **signedCPD**X where X is the time point, the change point score for degradation rates by the direction of the change (’-’ indicates down regulation).
+* (PECA-R and PECA-pS only) **FDR_S**X where X is the time point, the FDR for synthesis rates
+* (PECA-R and PECA-pS only) **FDR_D**X where X is the time point, the FDR for degradation rates
 
 # mRNAprot.pdf
 The gene-specific plots.
