@@ -1,28 +1,28 @@
 PECA expects three mandatory input files. These include **gene data**, **protein data**. The last file is a container for input parameters, which describes the name of the two data files, the number of replicates, and the time points (example files can be found in the [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) folder).
 
   The PECA software requires that the user provide the following options for data processing and modeling:
-* **FILE_X**:  
+* **FILE\_X**:  
 The name of the tab-delimited file containing the mRNA data.  
 Append `0` after a whitespace to switch off log-transformation.
-* **FILE_M (PECA-pS only)**:  
+* **FILE\_M (PECA-pS only)**:  
 The name of the tab-delimited file containing the M channel (degradation proxy) data.  
 Append `0` after a whitespace to switch off log-transformation.  
-The PECA software will match the rows by the gene IDs, and only gene IDs that appear in all 3 files FILE_M, FILE_X and FILE_Y will be analyzed.
-* **FILE_Y**:
+The PECA software will match the rows by the gene IDs, and only gene IDs that appear in all 3 files FILE\_M, FILE\_X and FILE\_Y will be analyzed.
+* **FILE\_Y**:
     * for PECA-pS: The name of the tab-delimited file containing the H channel (synthesis proxy) data.  
 Append `0` after a whitespace to switch off log-transformation.  
-The PECA software will match the rows by the gene IDs, only gene IDs that appear in all 3 files FILE_M, FILE_X and FILE_Y will be analyzed. 
+The PECA software will match the rows by the gene IDs, only gene IDs that appear in all 3 files FILE\_M, FILE\_X and FILE\_Y will be analyzed. 
     * for all other PECA modules: The name of the tab-delimited file containing the protein data.  
 Append `0` after a whitespace to switch off log-transformation.  
-The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE_X and FILE\_Y will be analysed.
+The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE\_X and FILE\_Y will be analysed.
 * **TIME**: The time points.
 * **SMOOTHING**: The smoothing parameters. Two positive real number separated by a whitespace.  
 Remove line if no smoothing is required.
-* **N_BURN**: Number of burn-in.
-* **N_THIN**: Number of thinning.
-* **N_SAMPLE**: Number of MCMC samples to collect.  
+* **N\_BURN**: Number of burn-in.
+* **N\_THIN**: Number of thinning.
+* **N\_SAMPLE**: Number of MCMC samples to collect.  
 Note that  
-`(total number of iteration) = N_BURN + N_THIN × N_SAMPLE`  
+`(total number of iteration) = N\_BURN + N\_THIN × N\_SAMPLE`  
 
 If module data (network information) is used, the following options need to be set:
 * **MODULE**: The name of the file containing the module data. Exclude this line when module data is not used.
