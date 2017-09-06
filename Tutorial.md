@@ -13,7 +13,7 @@ After the completion of the MCMC, run the Python script [peca\_core.py](https://
 `> python3 peca_core.py`
 
 ## PECA\_GSA input file
-Optionally, once the PECA analysis is done, a GSA analysis can be done on the change points scores. First the input file:
+Optionally, once the PECA analysis is done, a GSA analysis can be done on the change points scores. First the input parameter file:
 
 [input parameter file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_gsa/input_params.txt)
 
