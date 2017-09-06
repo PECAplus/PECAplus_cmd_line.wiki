@@ -20,9 +20,9 @@ The gene-specific plots.
 _The GSA module gives the following output:_
 # Goterms.txt
 A table of p-values corresponding to the CPS in PECA analysis. The columns headers are:
-* **GO size**, the number of genes in the pathway
-* **GO EdgeCount** (PECA-N only), the number of edges incident to the gene.
-* **GO size background**, the number of genes in the pathway that appears in the experimental data.
+* **GO\_size**, the number of genes in the pathway
+* **GO\_EdgeCount** (PECA-N only), the number of edges incident to the gene.
+* **GO\_size\_background**, the number of genes in the pathway that appears in the experimental data.
 * **Up(X)** where X is the time point, the p-value based on the number of up-regulated genes
 * **MaxSig(Up)**, the maximum of −log10(Up(X)) for all X.
 * **Down(X)** where X is the time point, the p-value based on the number of down-regulated genes
