@@ -16,7 +16,7 @@ This file contains log_e-transformed mRNA and protein data, rate parameters and 
 The gene-specific plots.
 
 
-_The GSA module gives the following output:_
+__The GSA module gives the following output:__
 # Goterms.txt
 A table of p-values corresponding to the CPS in PECA analysis. The columns headers are:
 * **GO size**, the number of genes in the pathway
