@@ -3,17 +3,17 @@ PECA expects three mandatory input files. These include **gene data**, **protein
   The PECA software requires that the user provide the following options for data processing and modeling:
 * **FILE\_X**:  
 The name of the tab-delimited file containing the mRNA data.  
-Append `0` after a whitespace to switch off log-transformation.
+Append `0` after a whitespace to switch off log<sub>e</sub>-transformation.
 * **FILE\_M (PECA-pS only)**:  
 The name of the tab-delimited file containing the M channel (degradation proxy) data.  
-Append `0` after a whitespace to switch off log-transformation.  
+Append `0` after a whitespace to switch off log<sub>e</sub>-transformation.  
 The PECA software will match the rows by the gene IDs, and only gene IDs that appear in all 3 files FILE\_M, FILE\_X and FILE\_Y will be analyzed.
 * **FILE\_Y**:
     * for PECA-pS: The name of the tab-delimited file containing the H channel (synthesis proxy) data.  
-Append `0` after a whitespace to switch off log-transformation.  
+Append `0` after a whitespace to switch off log<sub>e</sub>-transformation.  
 The PECA software will match the rows by the gene IDs, only gene IDs that appear in all 3 files FILE\_M, FILE\_X and FILE\_Y will be analyzed. 
     * for all other PECA modules: The name of the tab-delimited file containing the protein data.  
-Append `0` after a whitespace to switch off log-transformation.  
+Append `0` after a whitespace to switch off log<sub>e</sub>-transformation.  
 The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE\_X and FILE\_Y will be analysed.
 * **TIME**: The time points.
 * **SMOOTHING**: The smoothing parameters. Two positive real number separated by a whitespace.  
