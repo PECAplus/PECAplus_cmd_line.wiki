@@ -14,7 +14,7 @@ Append `0` after a whitespace to switch off log-transformation.
 The PECA software will match the rows by the gene IDs, only gene IDs that appear in all 3 files FILE_M, FILE_X and FILE_Y will be analyzed. 
     * for all other PECA modules: The name of the tab-delimited file containing the protein data.  
 Append `0` after a whitespace to switch off log-transformation.  
-The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE_X and FILE_Y will be analysed.
+The PECA software will match the rows by the gene IDs, only gene ID that appear in both FILE_X and FILE\_Y will be analysed.
 * **TIME**: The time points.
 * **SMOOTHING**: The smoothing parameters. Two positive real number separated by a whitespace.  
 Remove line if no smoothing is required.
