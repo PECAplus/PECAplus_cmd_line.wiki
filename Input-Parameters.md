@@ -22,7 +22,7 @@ Remove line if no smoothing is required.
 * **N\_THIN**: Number of thinning.
 * **N\_SAMPLE**: Number of MCMC samples to collect.  
 Note that  
-`(total number of iteration) = N\_BURN + N\_THIN × N\_SAMPLE`  
+`(total number of iteration) = N_BURN + N_THIN × N_SAMPLE`  
 
 If module data (network information) is used, the following options need to be set:
 * **MODULE**: The name of the file containing the module data. Exclude this line when module data is not used.
