@@ -26,9 +26,9 @@ A table of p-values corresponding to the CPS in PECA analysis. The columns heade
 * **GO\_EdgeCount** (PECA-N only), the number of edges incident to the gene.
 * **GO\_size\_background**, the number of genes in the pathway that appears in the experimental data.
 * **Up(X)** where X is the time point, the p-value based on the number of up-regulated genes
-* **MaxSig(Up)**, the maximum of −log<sub>10</sub>(Up(X)) for all X.
+* **MaxSig(Up)**, the maximum of −log<sub>10</sub>(Up(X)) of all X.
 * **Down(X)** where X is the time point, the p-value based on the number of down-regulated genes
-* **MaxSig(Down)**, the maximum of −log<sub>10</sub>(Down(X)) for all X.
+* **MaxSig(Down)**, the maximum of −log<sub>10</sub>(Down(X)) of all X.
 * **Sig(X)** where X is the time point, the p-value based on the number of up-regulated and down-regulated genes
-* **Max(Both)**, the maximum of −log<sub>10</sub>(Sig(X)) for all X.
+* **Max(Both)**, the maximum of −log<sub>10</sub>(Sig(X)) of all X.
 
