@@ -1,6 +1,6 @@
 _The Python script will produce the following output:_
 
-# data R CPS.txt
+# data\_R\_CPS.txt
 This file contains log<sub>e</sub>-transformed mRNA and protein data, rate parameters and change points scores. The columns headers are:
 * **R**X where X is the time point  
   * the synthesis rates for PECA-R and PECA-pS
