@@ -17,6 +17,7 @@ This file contains log<sub>e</sub>-transformed mRNA and protein data, rate param
 # mRNAprot.pdf
 The gene-specific plots.
 
+---
 
 _The GSA module gives the following output:_
 # Goterms.txt
