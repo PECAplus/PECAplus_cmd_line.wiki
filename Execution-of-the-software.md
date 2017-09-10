@@ -4,7 +4,7 @@ When the input data and input parameter file is ready, use the following command
 
 Run the MCMC component of PECA program:
 
-` > ./peca/bin/peca [peca-input-parameter-file]`
+` > ./peca_[name]/peca_[name]_bin [peca-input-parameter-file]`
 
 After the completion of the MCMC, run the Python script to get the summary and gene-specific plots
 
@@ -12,13 +12,13 @@ After the completion of the MCMC, run the Python script to get the summary and g
 
 Optionally, run the GSA analysis on the PECA output:
 
-` > ./peca_gsa/bin/gsa [gsa-input-parameter-file]`
+` > ./peca_gsa/gsa_bin [gsa-input-parameter-file]`
 
 # For 64-bit Windows
 
 Run the MCMC component of PECA program:
 
-` > .\windows64binary\peca.exe [peca-input-parameter-file]`
+` > .\windows64binary\peca_[name].exe [peca-input-parameter-file]`
 
 After the completion of the MCMC, run the Python script to get the summary and gene-specific plots. Optionally, run the GSA analysis on the PECA output:
 
