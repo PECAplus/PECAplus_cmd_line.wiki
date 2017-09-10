@@ -6,7 +6,7 @@ Note: PECA-core and PECA-N uses the same set of binary and Python script in the 
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
 
-`> ./peca_core/bin/peca <input_parameter_filename_here>`
+`> ./peca_core/peca_core_bin <input_parameter_filename_here>`
 
 After the completion of the MCMC, run the Python script [peca\_core.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_core/peca_core.py "peca_core.py") to get the summary and gene-specific plots
 
@@ -20,7 +20,7 @@ Optionally, once the PECA analysis is done, a GSA analysis can be done on the ch
 ## Run PECA\_GSA
 Once the input parameter file are prepared, you can run the PECA GSA analysis using the following command:
 
-` > ./peca_gsa/bin/gsa <input_parameter_filename_here>`
+` > ./peca_gsa/gsa_bin <input_parameter_filename_here>`
 
 # Tutorial: PECA-pS Analysis of mRNA-protein Data
 
@@ -32,7 +32,7 @@ Once the input parameter file are prepared, you can run the PECA GSA analysis us
 
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
 
-`> ./peca_R/bin/peca <input_parameter_filename_here>`
+`> ./peca_R/peca_r_bin <input_parameter_filename_here>`
 
 After the completion of the MCMC, run the Python script [peca\_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py "peca_r.py") to get the summary and gene-specific plots
 
@@ -48,7 +48,7 @@ After the completion of the MCMC, run the Python script [peca\_r.py](https://git
 
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
 
-`> ./peca_R/bin/peca <input_parameter_filename_here>`
+`> ./peca_R/peca_r_bin <input_parameter_filename_here>`
 
 After the completion of the MCMC, run the Python script [peca\_r.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_R/peca_r.py "peca_r.py") to get the summary and gene-specific plots
 
@@ -61,7 +61,7 @@ After the completion of the MCMC, run the Python script [peca\_r.py](https://git
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
 
-`> ./peca_core/bin/peca <input_parameter_filename_here>`
+`> ./peca_core/peca_core_bin <input_parameter_filename_here>`
 
 After the completion of the MCMC, run the Python script [peca\_core.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_core/peca_core.py "peca_core.py") to get the summary and gene-specific plots
 
