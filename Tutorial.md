@@ -62,7 +62,7 @@ After the completion of the MCMC, run the Python script [peca\_r.py](https://git
 ## input parameter file
 [input parameter file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_mRNA/input_params.txt)
 
-For mRNA-level analysis, you can can place the mRNA data as **FIlE\_Y**, and leave **FIlE_X** empty.
+For mRNA-level analysis, you can can place the mRNA data as **FILE\_Y**, and leave **FILE_X** empty.
 
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
