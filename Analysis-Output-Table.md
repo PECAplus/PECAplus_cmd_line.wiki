@@ -25,10 +25,10 @@ A table of p-values corresponding to the CPS in PECA analysis. The columns heade
 * **GO\_size**: number of genes in the pathway
 * **GO\_EdgeCount** (PECA-N only): number of edges connecting the gene.
 * **GO\_size\_background**: number of genes in the pathway that appears in the experimental data.
-* **Up(x)**: p-value for enrichment based on the number of up-regulated genes
-* **MaxSig(Up)**: maximum of −log<sub>10</sub>(Up(x)) of all time points.
-* **Down(x)**: p-value based on the number of down-regulated genes
-* **MaxSig(Down)**: the maximum of −log<sub>10</sub>(Down(x)) of all time points.
-* **Sig(x)**: p-value based on the number of up-regulated and down-regulated genes
-* **Max(Both)**: the maximum of −log<sub>10</sub>(Sig(x)) of all time points.
+* **Upx**: p-value for enrichment based on the number of up-regulated genes
+* **MaxSig(Up)**: maximum of −log<sub>10</sub>(Upx) of all time points.
+* **Downx**: p-value based on the number of down-regulated genes
+* **MaxSig(Down)**: the maximum of −log<sub>10</sub>(Downx) of all time points.
+* **Sigx**: p-value based on the number of up-regulated and down-regulated genes
+* **Max(Both)**: the maximum of −log<sub>10</sub>(Sigx) of all time points.
 
