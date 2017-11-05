@@ -16,7 +16,7 @@ The PECA software will match rows by gene IDs, only gene IDs that appear in all 
 Append `0` after a whitespace to switch off log<sub>e</sub>-transformation.  
 The PECA software will match rows by gene IDs, only gene ID that appear in both FILE\_X and FILE\_Y will be analysed.
 * **TIME**: The time points.
-* **SMOOTHING**: The smoothing parameters. The first number sets the value of _F_. The second number sets the value of _l_(see supplementary information). Remove line if no smoothing is required.
+* **SMOOTHING**: The smoothing parameters. The first number sets the value of _F_. The second number sets the value of _l_ (see supplementary information). Remove line if no smoothing is required.
 * **N\_BURN**: Number of burn-in in the MCMC sampler.
 * **N\_THIN**: Number of thinning in the MCMC sampler.
 * **N\_SAMPLE**: Number of MCMC samples to collect.  
