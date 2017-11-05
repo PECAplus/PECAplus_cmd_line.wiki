@@ -5,7 +5,9 @@ Note: PECA-core and PECA-N uses the same binary and Python script in the [peca\_
 
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
+
 `> ./peca_core/peca_core_bin <input_parameter_filename_here>`
+
 The above step may take a long time (e.g. 1 hour). Hence do not log off your computer. If you are using linux platform, you can launch the command in screen interface while you are offline.
 
 After the completion of the MCMC, run the Python script [peca\_core.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_core/peca_core.py "peca_core.py") to get the summary and gene-specific plots
