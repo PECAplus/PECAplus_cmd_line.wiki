@@ -1,12 +1,12 @@
-Note: PECA-core and PECA-N uses the same set of binary and Python script in the [peca\_core](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/peca_core) folder, PECA-R and PECA-PS uses the same set of binary and Python script in [peca\_r](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/peca_R) folder. All files in [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) are in Unix format, please use [unix2dos](https://en.wikipedia.org/wiki/Unix2dos) if you are on Windows platform.
+Note: PECA-core and PECA-N uses the same binary and Python script in the [peca\_core](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/peca_core) folder, PECA-R and PECA-pS uses the same set of binary and Python script in [peca\_r](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/peca_R) folder. All files in [examples](https://github.com/PECAplus/PECAplus_cmd_line/tree/master/examples) are in Unix format, please use [unix2dos](https://en.wikipedia.org/wiki/Unix2dos) if you are on Windows platform.
 # Tutorial: PECA, PECA-N Analysis of mRNA-protein Data
 ## input parameter file
 [input parameter file](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/examples/peca_n/input_params.txt)
 
 ## Run PECA
 Once the input parameter file and the two input files are prepared, you can run the PECA analysis using the following command:
-
 `> ./peca_core/peca_core_bin <input_parameter_filename_here>`
+The above step may take a long time (e.g. 1 hour). Hence do not log off your computer. If you are using linux platform, you can launch the command in screen interface while you are offline.
 
 After the completion of the MCMC, run the Python script [peca\_core.py](https://github.com/PECAplus/PECAplus_cmd_line/blob/master/peca_core/peca_core.py "peca_core.py") to get the summary and gene-specific plots
 
